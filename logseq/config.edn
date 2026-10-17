@@ -426,5 +426,5 @@
  :charge-strength -400}
  :graph/settings {:journal? false
  :builtin-pages? false
- :orphan-pages? true
+ :orphan-pages? false
  :excluded-pages? true}}
