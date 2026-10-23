@@ -427,4 +427,5 @@
  :graph/settings {:journal? false
  :builtin-pages? false
  :orphan-pages? false
- :excluded-pages? true}}
+ :excluded-pages? true}
+ :editor/preferred-pasting-file? true}
